@@ -1,0 +1,8 @@
+﻿admin.obj : error LNK2019: unresolved external symbol "public: __cdecl schedule_order::schedule_order(void)" (??0schedule_order@@QEAA@XZ) referenced in function "public: __cdecl admin::admin(void)" (??0admin@@QEAA@XZ)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl schedule_order::schedule_order(void)" (??0schedule_order@@QEAA@XZ)
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Student::student_menu(void)" (?student_menu@Student@@QEAAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Student::view_notification(void)" (?view_notification@Student@@QEAAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Student::add_complain(void)" (?add_complain@Student@@QEAAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Student::search_stock(void)" (?search_stock@Student@@QEAAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: void __cdecl Student::give_order(void)" (?give_order@Student@@QEAAXXZ) referenced in function main
+C:\Users\Aizaz Khan\Desktop\Cafe Management System\x64\Debug\Cafe Management System.exe : fatal error LNK1120: 6 unresolved externals
